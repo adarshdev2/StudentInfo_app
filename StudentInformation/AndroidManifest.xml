@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.student"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+    <!-- SDK versions -->
+    <uses-sdk
+        android:minSdkVersion="8"
+        android:targetSdkVersion="22" />
+
+    <application
+        android:label="Student Info App"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:theme="@android:style/Theme.Holo.Light">
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:label="Student Info Form">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>
